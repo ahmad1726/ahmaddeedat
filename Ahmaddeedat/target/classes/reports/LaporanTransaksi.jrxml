@@ -51,36 +51,6 @@ LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
 				</textElement>
 				<textFieldExpression><![CDATA["Transaksi"]]></textFieldExpression>
 			</textField>
-			<staticText>
-				<reportElement x="39" y="0" width="100" height="30" uuid="4f4aa64c-516c-453c-bf85-a1034874b3e1">
-					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="9f26979c-692e-412d-8c1c-2a1182ebe3bb"/>
-				</reportElement>
-				<text><![CDATA[id]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="137" y="0" width="100" height="30" uuid="8b262c32-0f71-4674-b0d0-6fe74959e767">
-					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="de04bd8e-e861-47ef-a3d1-47ef1fa10651"/>
-				</reportElement>
-				<text><![CDATA[nama]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="421" y="0" width="100" height="30" uuid="e04c6008-a885-4d61-b447-ec41e7f824ec">
-					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="62dda3bf-d596-4409-a903-bb611defee9c"/>
-				</reportElement>
-				<text><![CDATA[jenis_layanan]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="520" y="0" width="100" height="30" uuid="467bb22b-d563-4864-83c8-d0d313d64b3e">
-					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ae60ddb9-3868-494b-a315-9a3410416ad0"/>
-				</reportElement>
-				<text><![CDATA[total_biaya]]></text>
-			</staticText>
-			<staticText>
-				<reportElement x="424" y="0" width="100" height="30" uuid="908f25eb-0385-462d-a4d7-0a87d0a37a7a">
-					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7f9c85f1-0c57-4d6f-bb23-da0e6cb9395d"/>
-				</reportElement>
-				<text><![CDATA[metode_pembayaran]]></text>
-			</staticText>
 		</band>
 	</columnHeader>
 	<detail>

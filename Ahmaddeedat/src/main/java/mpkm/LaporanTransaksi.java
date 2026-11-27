@@ -11,7 +11,6 @@ import net.sf.jasperreports.engine.JasperReport;
 import net.sf.jasperreports.view.JasperViewer;
 
 public class LaporanTransaksi {
-
     private static final String URL = "jdbc:mysql://localhost:3306/mpkm";
     private static final String USER = "root";
     private static final String PASSWORD = "";
@@ -21,7 +20,6 @@ public class LaporanTransaksi {
             Class.forName("com.mysql.cj.jdbc.Driver");
             Connection conn = DriverManager.getConnection(URL, USER, PASSWORD);
 
-            // Sesuaikan path file LaporanTransaksi.jrxml jika berada di folder berbeda
             String jrxmlPath = "src/main/resources/reports/LaporanTransaksi.jrxml";
             JasperReport jasperReport = JasperCompileManager.compileReport(jrxmlPath);
 
