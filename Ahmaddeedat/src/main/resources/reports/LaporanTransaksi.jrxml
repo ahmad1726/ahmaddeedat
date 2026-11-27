@@ -8,16 +8,20 @@
     p.nama AS nama,
     t.jenis_layanan AS jenis_layanan,
     t.total_biaya AS total_biaya,
-    pb.metode_pembayaran AS metode_pembayaran
+    pb.metode_pembayaran AS metode_pembayaran,
+    pb.status AS status,
+    pb.sisa_pembayaran AS sisa_pembayaran
 FROM transaksi t
 JOIN pelanggan p ON t.id_pelanggan = p.id
-LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
+LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi;]]>
 	</queryString>
 	<field name="nama" class="java.lang.String"/>
 	<field name="id" class="java.lang.Integer"/>
 	<field name="jenis_layanan" class="java.lang.String"/>
 	<field name="total_biaya" class="java.lang.Integer"/>
 	<field name="metode_pembayaran" class="java.lang.String"/>
+	<field name="status" class="java.lang.String"/>
+	<field name="sisa_pembayaran" class="java.lang.String"/>
 	<background>
 		<band splitType="Stretch"/>
 	</background>
@@ -45,7 +49,7 @@ LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
 				<textFieldExpression><![CDATA["Nama Pelanggan"]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="380" y="20" width="100" height="30" uuid="5dd93d24-53a3-4b01-bd71-04d8123ead65"/>
+				<reportElement x="380" y="16" width="100" height="30" uuid="5dd93d24-53a3-4b01-bd71-04d8123ead65"/>
 				<textElement textAlignment="Center">
 					<font size="15"/>
 				</textElement>
@@ -56,7 +60,7 @@ LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
 	<detail>
 		<band height="125" splitType="Stretch">
 			<textField>
-				<reportElement x="0" y="10" width="80" height="30" uuid="81df32b2-63f6-4a27-84b6-95141b68ef71">
+				<reportElement x="0" y="0" width="80" height="30" uuid="81df32b2-63f6-4a27-84b6-95141b68ef71">
 					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="9f26979c-692e-412d-8c1c-2a1182ebe3bb"/>
 				</reportElement>
 				<textElement textAlignment="Center">
@@ -65,7 +69,7 @@ LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
 				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="80" y="10" width="100" height="30" uuid="4daf773e-1c5c-41fd-8278-d68755e3e24a">
+				<reportElement x="80" y="0" width="100" height="30" uuid="4daf773e-1c5c-41fd-8278-d68755e3e24a">
 					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="de04bd8e-e861-47ef-a3d1-47ef1fa10651"/>
 				</reportElement>
 				<textElement textAlignment="Center">
@@ -74,7 +78,7 @@ LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
 				<textFieldExpression><![CDATA[$F{nama}]]></textFieldExpression>
 			</textField>
 			<textField>
-				<reportElement x="280" y="0" width="100" height="30" uuid="94abd36b-560f-4409-8e01-0b09cec183ea">
+				<reportElement x="280" y="0" width="100" height="60" uuid="94abd36b-560f-4409-8e01-0b09cec183ea">
 					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="62dda3bf-d596-4409-a903-bb611defee9c"/>
 				</reportElement>
 				<textElement textAlignment="Center">
@@ -99,6 +103,24 @@ LEFT JOIN pembayaran pb ON t.id_transaksi = pb.id_transaksi]]>
 					<font size="12"/>
 				</textElement>
 				<textFieldExpression><![CDATA[$F{metode_pembayaran}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="380" y="30" width="100" height="30" uuid="425dc9e2-ee66-4bd3-8eed-b48a72297872">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c85a15fb-8a1a-4bb4-8d59-9f08f14f1091"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{status}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="480" y="30" width="80" height="30" uuid="26860126-3982-4922-b33d-4fc92bc8bd28">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="aa561bcd-2907-4e17-b703-7f1f279b538d"/>
+				</reportElement>
+				<textElement textAlignment="Center">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{sisa_pembayaran}]]></textFieldExpression>
 			</textField>
 		</band>
 	</detail>
